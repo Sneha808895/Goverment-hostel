@@ -1,0 +1,8 @@
+{
+  "name": "Government Girls Hostel, Karnataka",
+  "description": "Official portal for Government Girls Hostel, Karnataka offering free safe accommodation, nutritious meals, study facilities, and online admissions for meritorious girl students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
